@@ -11,7 +11,7 @@ Fortunately `Saturn72` enables the following log behavior
 - Override `ILogger` behavior to introduce difference function flow when `InsertLogRecord` method is called
 - Write the same message to multiple loggers
 
-Object override is done by creating new implementation of the desired interface and registration in the relevant `IDependencyRegistrar` (which is used by `Autofac` to register objects dependencies - see (Understand Dependency Injection)[Understand Dependency Injection]). After your override is registered use the next code principle to add log record:
+Object override is done by creating new implementation of the desired interface and registration in the relevant `IDependencyRegistrar` (which is used by `Autofac` to register objects dependencies - see [Understand Dependency Injection](Understand Dependency Injection)). After your override is registered use the next code principle to add log record:
         
     //when override the default ILogger
     var myLoggerImpl = EngineContext.Current.Resolve<ILogger>();
