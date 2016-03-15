@@ -8,6 +8,6 @@ The solution contains the following main sections:
 2. **Common libraries** - The libraries where you place your applicaiton logic and contain as runtime entry point for your application. You should develop your application in this folder.
  * Saturn72.App.Common - The default behavior for application loading and management.
 3. **SampleApp** - simple basic application delivered with the code demonstrating how to use the framework.
-4. **Modules** - application modules. Modules are framework extensions or implementation that are mandatory for application execution see [Modules] for more details
-5. **Plugins** - modules extends your application functinoality, but do not block it from running if missing or misconfiged. for more details see [Plugins]
+4. **Modules** - application modules. Modules are framework extensions or implementation that are mandatory for application execution see [Modules](Modules) for more details
+5. **Plugins** - modules extends your application functinoality, but do not block it from running if missing or misconfiged. for more details see [Plugins](Plugins)
 6. **_git_submodules** - git submodules used to develop the application. We use sub modules to develop our code base in parralle, and the submodules should be translated to nuget packages after stabilized.
