@@ -1,8 +1,11 @@
 Welcome to the Saturn72.Core wiki!
 
-Saturn72.Core are the core libraries of Saturn72.Web. 
-The next sections explains how to use, extend and replace the exist functionality easily and quickly
+Saturn72.Core is infrastructure for creating complex .Net applications fast and safe.
+The next sections explains the Saturn72.Core, the main objects, how to use, extend and replace your application functionality easily and quickly
 
+* [Solution structure] (Sulution structure)
+
+----- OLD TUTORIALS - SHOULD BE REVIEWED -----
 * [Add pre-application start action](Add pre-application start action)
 * [Understand Logger](Understand Logger)
 * [Understand Dependency Injection](Understand Dependency Injection)
