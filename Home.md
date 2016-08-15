@@ -4,6 +4,7 @@ Saturn72.Core is infrastructure for creating complex .Net applications fast and 
 The next sections explains the Saturn72.Core, the main objects, how to use, extend and replace your application functionality easily and quickly
 
 * [Solution structure] (Sulution structure)
+* [User Role Management] (User Role Management)
 
 ----- OLD TUTORIALS - SHOULD BE REVIEWED -----
 * [Add pre-application start action](Add pre-application start action)
