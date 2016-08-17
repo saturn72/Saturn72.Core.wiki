@@ -8,30 +8,11 @@ All merged code should be written in TDD practice, and offer aside from function
 Unit tests project name must reflect project components test, therefore it must follow the same naming convensions the project under test. This include internal project structure, test classes names, test method names etc.
 **Place in the solution** - unit test project should placed in "Tests" directory in the solution. This step helps discover the unit test durin automatic process (auto build in CI, for instance).
 **Test Project Structure** should reflect the project under test structure include directories structure and and object names. All object names should suffixed with "Tests"
-<code>
-solution root
-|- Saturn72.Core
-| |- Directory1
-| | |- Object1.cs
-| | |- Object2.cs
-| |- Directory2
-| | |- Object3.cs
-| | |- Object4.cs
-|-Tests
-| |-Saturn72.Core.Tests
-| | |- Directory1
-| | | |- Object1Tests.cs
-| | | |- Object2Tests.cs
-| | |- Directory2
-| | | |- Object3Tests.cs
-| | | |- Object4Tests.cs
-</code>
+
 **Test project name** must have the same name as the project under test, followed by ".Tests". For instance: if the project contains the code (project under test) name is "Saturn72.Core", then the test project will be placed in \Test folder of the solution and the name of the test project should be "Saturn72.Core.Tests":
-<code>
-solution root
-|-Saturn72.Core
-|-Tests
-  |-Saturn72.Core.Tests
-</code>
 
 **Test classes name** like the project name all test classes names must suffixed with "Tests" words, and placed in the same namespace the class under test is place in the project under test. For instance: If `Calculator.cs` is the class under test and is placed in `Apps.Calculator.Core` namespace, then the tests container class should named `CalculatorTests.cs` and placed in `Apps.Calculator.Core` namespace of the test project.
+
+**Test resources** are general resources required to successfully run tests (dlls, text files, images etc). All of which should placed in the `Resources` folder of your test project. Feel free to create internal folders hierarchy if required. Remember to choose the correct build behavior in order to copy them during build)
+
+![Test Solution Structure](C:\temp\Capture.JPG)
