@@ -5,6 +5,7 @@ The next sections explains the Saturn72.Core, the main objects, how to use, exte
 
 ##### Coding
 * [Repository Structure] (Repository Structure)
+* [Code Naming Conventions] (Code Naming Conventions)
 * [Solution structure] (Sulution structure)
 
 ##### Features
