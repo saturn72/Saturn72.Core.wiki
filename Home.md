@@ -7,6 +7,7 @@ The next sections explains the Saturn72.Core, the main objects, how to use, exte
 * [Repository Structure] (Repository Structure)
 * [Code Naming Conventions] (Code Naming Conventions)
 * [Solution structure] (Sulution structure)
+* [Testing] (Testing)
 
 ##### Features
 * [User Role Management] (User Role Management)
