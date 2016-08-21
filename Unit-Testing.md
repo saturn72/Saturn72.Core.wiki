@@ -5,13 +5,13 @@ All merged code should be written in TDD practice, and offer aside from function
 
 #### Coding Standards For Unit Tests
 ##### Test Project General Details
-Unit tests project name must reflect project components test, therefore it must follow the same naming convensions the project under test. This include internal project structure, test classes names, test method names etc.
+Unit tests project name reflects project components tests, therefore it must follow the same naming conventions as the project under test. This include internal project structure, classes names, test method names etc.
 
-**Place in the solution** - unit test project should placed in "Tests" directory in the solution. This step helps discover the unit test durin automatic process (auto build in CI, for instance).
+**Place in the solution** - unit test project should placed under "Tests" directory of the solution. This helps discover the unit test during automatic inspection (auto build in CI, for instance).
 
-**Test Project Structure** should reflect the project under test structure include directories structure and and object names. All object names should suffixed with "Tests"
+**Test Project Structure** as mentioned, should reflect the project under test structure include directories structure and and object names. All object names should suffixed with "Tests"
 
-**Test project name** must have the same name as the project under test, followed by ".Tests". For instance: if the project contains the code (project under test) name is "Saturn72.Core", then the test project will be placed in \Test folder of the solution and the name of the test project should be "Saturn72.Core.Tests":
+**Test project name** must have the same name as the project under test, followed by **".Tests"** (The word _.Tests_ must be the last word in project name (again for auto discovery process). For instance: if the project contains the code (project under test) name is "Saturn72.Core", then the test project will be placed in \Test folder of the solution and the name of the test project should be "Saturn72.Core.Tests":
 
 **Test classes name** like the project name all test classes names must suffixed with "Tests" words, and placed in the same namespace the class under test is place in the project under test. For instance: If `Calculator.cs` is the class under test and is placed in `Apps.Calculator.Core` namespace, then the tests container class should named `CalculatorTests.cs` and placed in `Apps.Calculator.Core` namespace of the test project.
 
